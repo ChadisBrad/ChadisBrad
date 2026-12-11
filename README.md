@@ -1,6 +1,6 @@
 <img src="assets/email/s-tile.gif" width="64" align="right" alt="The SOLutions S drawn in characters">
 
-### Sol Soleiman
+### Sol Soleiman 
 
 Insurance broker building the systems broking never had.
 
